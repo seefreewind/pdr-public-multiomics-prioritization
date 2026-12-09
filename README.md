@@ -16,7 +16,7 @@ python scripts/figures.py
 
 These commands replay downstream ranking, TWAS multiple-testing checks, bulk consistency, saved-label cluster comparisons and figures. They do not certify raw-count discovery, fresh Harmony fitting, complete gene remapping or FUSION allele/model orientation. Candidate eligibility was retrospectively reconstructed and its historical timing remains unknown. TWAS supports association, not causality or colocalization. OCTA is unpaired biological context. Rank stability is not biological validity or evidence of superiority to a single layer.
 
-See [data sources and reuse boundaries](revision_v2/DATA_SOURCES.md). The existing LICENSE notice is unchanged; no new blanket license is granted over third-party data or models.
+See [data sources and reuse boundaries](revision_v2/DATA_SOURCES.md). Author-owned code and derived results in this revision are licensed under CC BY 4.0, confirmed on 2026-12-09. Third-party resources retain their original terms. The updated LICENSE and Zenodo record description supersede the earlier pending-authorization notice in the unchanged curated ZIP.
 
 **Archival status:** DOI 10.5281/zenodo.21404212 denotes the previous repository archive; 10.5281/zenodo.21270143 denotes a separate earlier project archive. Neither denotes `jag-revision-v2`. Cite the current GitHub release until a new Zenodo version has been published and verified. The historical availability wording below must not be used for this revision.
 

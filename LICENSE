@@ -1,1 +1,17 @@
-License for code and processed outputs requires author confirmation before public release.
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Author-owned code and derived results in revision_v2 are licensed under CC BY 4.0,
+as explicitly confirmed by the author on 2026-12-09.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Yi Zha, Da Lin, Ying Chen, Yue Liu and Yu Zhang; PDR public
+multi-omics candidate-prioritization project. Cite the release and archive used.
+
+Third-party data, software, model resources and source-derived materials retain
+their original licenses and access terms. This notice does not relicense those
+materials or override their original terms. Earlier historical materials retain
+their applicable terms.
+
+This confirmation supersedes the pending-authorization notice included in the
+original jag-revision-v2 curated ZIP; it does not change that ZIP's code or data.
