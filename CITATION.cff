@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: "Cite the jag-revision-v2 GitHub release for current code. Earlier Zenodo records do not archive this release."
+message: "Cite the jag-revision-v2 Zenodo archive for the current downstream replay package."
 title: "Retrospective multi-source evidence audit and candidate prioritization in proliferative diabetic retinopathy"
 version: "jag-revision-v2"
 date-released: "2026-12-09"
 repository-code: "https://github.com/seefreewind/pdr-public-multiomics-prioritization"
 url: "https://github.com/seefreewind/pdr-public-multiomics-prioritization/releases/tag/jag-revision-v2"
+doi: "10.5281/zenodo.25010220"
+license: "CC-BY-4.0"
 authors:
   - family-names: "Zha"
     given-names: "Yi"

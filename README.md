@@ -18,7 +18,9 @@ These commands replay downstream ranking, TWAS multiple-testing checks, bulk con
 
 See [data sources and reuse boundaries](revision_v2/DATA_SOURCES.md). Author-owned code and derived results in this revision are licensed under CC BY 4.0, confirmed on 2026-12-09. Third-party resources retain their original terms. The updated LICENSE and Zenodo record description supersede the earlier pending-authorization notice in the unchanged curated ZIP.
 
-**Archival status:** DOI 10.5281/zenodo.21404212 denotes the previous repository archive; 10.5281/zenodo.21270143 denotes a separate earlier project archive. Neither denotes `jag-revision-v2`. Cite the current GitHub release until a new Zenodo version has been published and verified. The historical availability wording below must not be used for this revision.
+**Current archive:** [10.5281/zenodo.25010220](https://doi.org/10.5281/zenodo.25010220), version `jag-revision-v2`, published 2026-12-09 under CC BY 4.0. Its curated ZIP is byte-identical to the GitHub release asset (18,073,703 bytes; MD5 `5599b2d59ffacfd4c3973ea565ccda88`; SHA-256 `364135cabe989b5aaa8a65131775c84602059f8ad9aa2deabb4556c70e22789b`). This is a manually deposited new version, not an assertion that automatic GitHub-to-Zenodo synchronization is enabled.
+
+DOI 10.5281/zenodo.21404212 denotes the previous repository archive; 10.5281/zenodo.21270143 denotes a separate earlier project archive. Neither denotes `jag-revision-v2`. The historical availability wording below must not be used for this revision.
 
 ---
 
