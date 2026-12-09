@@ -1,0 +1,13 @@
+{
+  "scrna": {
+    "rho": 0.9979433526253103,
+    "top30_overlap": 30
+  },
+  "consensus": {
+    "rho": 0.9994573254498772,
+    "top30_overlap": 30
+  },
+  "reference_vs_primary_scrna_rho": 0.9999999999999999,
+  "normalization_genes": 30880,
+  "scope": "post hoc technical raw-union reconstruction; fixed clusters and 430 genes; not an exact replay of var_names_make_unique feature provenance or independent cell-identity validation"
+}

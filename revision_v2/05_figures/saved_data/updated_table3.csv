@@ -1,0 +1,9 @@
+Gene,Primary rank,Mapping method,Best FinnGen endpoint,Best FinnGen P,FinnGen tier,TWAS endpoint,TWAS P,Candidate-level TWAS FDR,TWAS Z,TWAS tier,FinnGen MHC caution,TWAS MHC caution,Interpretation
+COL5A1,1,FinnGen nearest-gene screening,DM_RET,0.000191,nominal screening nearest gene,DM_RET_STRICT,0.033,0.454,-2.13,retina TWAS nominal 0.05,No,No,Candidate-level supportive regulatory association only
+CTSB,3,FinnGen nearest-gene screening,DM_RET,0.000201,nominal screening nearest gene,DM_RET,0.021,0.336,2.31,retina TWAS nominal 0.05,No,No,Candidate-level supportive regulatory association only
+CFH,7,FinnGen nearest-gene screening,DM_RET,8.9e-19,genome wide significant nearest gene,DM_RET,0.013,0.239,2.48,retina TWAS nominal 0.05,No,No,Candidate-level supportive regulatory association only
+CDH6,25,FinnGen nearest-gene screening,DM_RET,1.4e-05,nominal screening nearest gene,DM_RET_EXMORE,0.002,0.042,3.09,retina TWAS FDR 0.05,No,No,Candidate-level supportive regulatory association only
+CDH2,34,FinnGen nearest-gene screening,DM_RET_EXMORE,2.37e-08,genome wide significant nearest gene,DM_RET_EXMORE,0.022,0.283,2.28,retina TWAS nominal 0.05,No,No,Candidate-level supportive regulatory association only
+FRMD4A,34,FinnGen nearest-gene screening,DM_RET,1.58e-05,nominal screening nearest gene,DM_RET,4.97e-05,0.001,-4.06,retina TWAS FDR 0.05,No,No,Candidate-level supportive regulatory association only
+CTSD,69,FinnGen nearest-gene screening,DM_RET_STRICT,0.000648,nominal screening nearest gene,DM_RET_STRICT,0.046,0.541,-2.0,retina TWAS nominal 0.05,No,No,Candidate-level supportive regulatory association only
+LSP1,212,FinnGen nearest-gene screening,DM_RET_EXMORE,0.002,weak recorded not scored,DM_RET_EXMORE,0.003,0.064,2.94,retina TWAS FDR 0.10,No,No,Candidate-level supportive regulatory association only

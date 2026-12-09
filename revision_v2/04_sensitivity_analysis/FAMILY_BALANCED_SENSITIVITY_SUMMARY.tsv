@@ -1,0 +1,2 @@
+scenario	n	spearman_rho	kendall_tau	top10_overlap	top10_jaccard	top20_overlap	top20_jaccard	top30_overlap	top30_jaccard
+post_hoc_family_balanced_1_3_1_3_1_6_1_6	430	0.9636042982696381	0.8338747526794348	8	0.6666666666666666	16	0.6666666666666666	21	0.5384615384615384

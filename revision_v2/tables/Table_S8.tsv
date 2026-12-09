@@ -1,0 +1,7 @@
+Table S8. MHC masking and midpoint-rank implementation
+Post hoc sensitivity analysis / technical verification; full precision preserved. Missing numeric values are blank (not zero); Inf is textual positive infinity. See File_information for units and numerical-zero interpretation.
+layer	n_missing	n_available	missing_rank	missing_points	n_observed_weaker_than_midpoint	n_missing_outranking_any_weak	n_MHC_masked	MHC_rule	source_flag_basis	genes_retained_in_universe	alternative_nonMHC_record_rescued	all_valid_MHC_models_in_BH
+scrna	0	430	215.5	215.5	215	0	0	not applicable		430	No; masks selected gene-level best-record summary	Yes
+bulk	0	430	215.5	215.5	216	0	0	not applicable		430	No; masks selected gene-level best-record summary	Yes
+finngen	14	416	215.5	215.5	201	14	14	mask before ranking; retain gene; midpoint missing contribution	best associated variant: chr6 25-34Mb inclusive GRCh38	430	No; masks selected gene-level best-record summary	Yes
+twas	166	264	215.5	215.5	49	166	12	mask before ranking; retain gene; midpoint missing contribution	FUSION .MHC: chr6 P0>26Mb P1<34Mb in native model coordinates	430	No; masks selected gene-level best-record summary	Yes

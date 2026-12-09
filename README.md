@@ -1,5 +1,29 @@
 # PDR public multi-omics candidate prioritization audit
 
+## Current release: jag-revision-v2
+
+The current workflow is in **[revision_v2/](revision_v2/README.md)**. It contains tested relative-path code, necessary saved inputs, cleaned supplementary TSV exports and figure dependencies for the Journal of Applied Genetics revision. The remaining root outputs, reports and scripts below are historical materials, not the current workflow. No new manuscript files or reviewer correspondence are included in this release.
+
+From `revision_v2/`, use an isolated Python environment and run:
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/replay_downstream.py --inputs replay_inputs --output replay_test
+python scripts/replay_clusters_V2.py
+python scripts/figure_parts_V2.py
+python scripts/figures.py
+```
+
+These commands replay downstream ranking, TWAS multiple-testing checks, bulk consistency, saved-label cluster comparisons and figures. They do not certify raw-count discovery, fresh Harmony fitting, complete gene remapping or FUSION allele/model orientation. Candidate eligibility was retrospectively reconstructed and its historical timing remains unknown. TWAS supports association, not causality or colocalization. OCTA is unpaired biological context. Rank stability is not biological validity or evidence of superiority to a single layer.
+
+See [data sources and reuse boundaries](revision_v2/DATA_SOURCES.md). The existing LICENSE notice is unchanged; no new blanket license is granted over third-party data or models.
+
+**Archival status:** DOI 10.5281/zenodo.21404212 denotes the previous repository archive; 10.5281/zenodo.21270143 denotes a separate earlier project archive. Neither denotes `jag-revision-v2`. Cite the current GitHub release until a new Zenodo version has been published and verified. The historical availability wording below must not be used for this revision.
+
+---
+
+## Historical repository description
+
 This repository contains the reproducible manuscript-support package for a
 public-data, secondary evidence audit and candidate prioritization study in
 proliferative diabetic retinopathy (PDR).

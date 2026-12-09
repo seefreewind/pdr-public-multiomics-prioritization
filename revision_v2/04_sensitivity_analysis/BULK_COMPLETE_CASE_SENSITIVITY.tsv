@@ -1,0 +1,431 @@
+gene	n_evaluable	n_positive	n_negative	n_positive_FDR	n_zero	n_negative_nonsignificant	strict	directionally_consistent	heterogeneous	missing_datasets	complete_case	complete_case_strict
+A2M	4	4	0	2	0	0	True	True	False		True	True
+ABCC9	4	3	1	1	0	0	False	False	True		True	False
+ABCG2	4	2	2	1	0	2	False	False	True		True	False
+ACSL1	4	2	2	0	0	1	False	False	True		True	False
+ACTA2	4	4	0	1	0	0	False	True	False		True	False
+ACTG1	4	4	0	0	0	0	False	True	False		True	False
+ADGRL4	2	2	0	1	0	0	False	True	False	GSE60436;GSE94019	False	False
+AEBP1	4	3	1	2	0	1	False	False	True		True	False
+AHSP	2	1	1	0	0	0	False	False	True	GSE160306/GSE160310;GSE94019	False	False
+AIF1	4	4	0	1	0	0	False	True	False		True	False
+AKAP12	4	1	3	0	0	2	False	False	True		True	False
+AKAP13	4	4	0	1	0	0	False	True	False		True	False
+ALAS2	2	1	1	0	0	0	False	False	True	GSE94019;GSE160306/GSE160310	False	False
+ALOX5AP	4	3	1	2	0	1	False	False	True		True	False
+ANK1	4	1	3	0	0	2	False	False	True		True	False
+ANK3	4	0	4	0	0	3	False	False	False		True	False
+ANO2	3	0	3	0	0	2	False	False	False	GSE60436	False	False
+ANXA2	4	3	1	2	0	1	False	False	True		True	False
+APLP2	4	1	3	0	0	2	False	False	True		True	False
+APOA1	2	1	1	0	0	0	False	False	True	GSE94019;GSE160306/GSE160310	False	False
+APOA2	1	1	0	0	0	0	False	False	False	GSE102485;GSE94019;GSE160306/GSE160310	False	False
+APOA4	1	0	1	0	0	1	False	False	False	GSE94019;GSE160306/GSE160310;GSE102485	False	False
+APOB	4	3	1	0	0	0	False	False	True		True	False
+APOC1	4	4	0	2	0	0	True	True	False		True	True
+APOC2	2	1	1	1	0	1	False	False	True	GSE102485;GSE160306/GSE160310	False	False
+APOC3	1	0	1	0	0	1	False	False	False	GSE160306/GSE160310;GSE94019;GSE102485	False	False
+APOE	4	3	1	0	0	1	False	False	True		True	False
+ARHGAP15	4	4	0	2	0	0	True	True	False		True	True
+ARHGAP42	3	2	1	0	0	1	False	False	True	GSE60436	False	False
+ARL15	4	2	2	2	0	2	False	False	True		True	False
+ASAH1	4	2	2	1	0	1	False	False	True		True	False
+ATP1B3	4	3	1	2	0	0	False	False	True		True	False
+BGN	4	3	1	3	0	1	False	False	True		True	False
+BLVRB	4	2	2	0	0	1	False	False	True		True	False
+BMP2K	4	4	0	1	0	0	False	True	False		True	False
+C11orf96	3	2	1	0	0	1	False	False	True	GSE102485	False	False
+C1QA	4	4	0	2	0	0	True	True	False		True	True
+C1QB	4	3	1	2	0	1	False	False	True		True	False
+C1QC	4	4	0	2	0	0	True	True	False		True	True
+C1R	4	3	1	1	0	0	False	False	True		True	False
+C1orf162	4	3	1	0	0	1	False	False	True		True	False
+C3	4	3	1	1	0	0	False	False	True		True	False
+C4BPA	2	2	0	0	0	0	False	True	False	GSE160306/GSE160310;GSE94019	False	False
+C5	4	2	2	0	0	2	False	False	True		True	False
+C5AR1	4	4	0	2	0	0	True	True	False		True	True
+C9	2	2	0	0	0	0	False	True	False	GSE160306/GSE160310;GSE94019	False	False
+CA1	2	1	1	0	0	1	False	False	True	GSE160306/GSE160310;GSE94019	False	False
+CA2	4	2	2	0	0	1	False	False	True		True	False
+CACNA1C	4	3	1	1	0	1	False	False	True		True	False
+CALD1	4	3	1	2	0	1	False	False	True		True	False
+CCDC102B	4	3	1	2	0	1	False	False	True		True	False
+CCDC80	4	3	1	2	0	1	False	False	True		True	False
+CCDC88A	4	2	2	0	0	1	False	False	True		True	False
+CCL3	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+CCL3L1	2	2	0	1	0	0	False	True	False	GSE102485;GSE160306/GSE160310	False	False
+CCL4	3	3	0	0	0	0	False	True	False	GSE160306/GSE160310	False	False
+CCL4L2	2	2	0	0	0	0	False	True	False	GSE160306/GSE160310;GSE60436	False	False
+CCL5	3	3	0	2	0	0	True	True	False	GSE160306/GSE160310	False	False
+CD14	4	4	0	2	0	0	True	True	False		True	True
+CD163	4	4	0	2	0	0	True	True	False		True	True
+CD2	2	2	0	2	0	0	True	True	False	GSE160306/GSE160310;GSE94019	False	False
+CD247	3	2	1	0	0	1	False	False	True	GSE94019	False	False
+CD37	4	4	0	1	0	0	False	True	False		True	False
+CD3D	2	2	0	2	0	0	True	True	False	GSE160306/GSE160310;GSE94019	False	False
+CD3E	3	2	1	2	0	1	False	False	True	GSE160306/GSE160310	False	False
+CD3G	2	2	0	2	0	0	True	True	False	GSE94019;GSE160306/GSE160310	False	False
+CD52	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+CD59	4	3	1	2	0	1	False	False	True		True	False
+CD69	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+CD74	4	4	0	2	0	0	True	True	False		True	True
+CD83	4	4	0	1	0	0	False	True	False		True	False
+CD96	3	1	2	1	0	2	False	False	True	GSE160306/GSE160310	False	False
+CDC42SE2	4	2	2	1	0	2	False	False	True		True	False
+CDH11	4	3	1	2	0	1	False	False	True		True	False
+CDH13	4	3	1	2	0	1	False	False	True		True	False
+CDH2	4	4	0	1	0	0	False	True	False		True	False
+CDH6	4	3	1	1	0	1	False	False	True		True	False
+CEBPD	4	1	3	0	0	2	False	False	True		True	False
+CELF2	4	2	2	0	0	2	False	False	True		True	False
+CFH	4	3	1	2	0	1	False	False	True		True	False
+CHKA	4	1	3	0	0	2	False	False	True		True	False
+CLDN5	4	2	2	1	0	2	False	False	True		True	False
+CLEC14A	4	3	1	2	0	1	False	False	True		True	False
+CLEC2D	4	3	1	1	0	1	False	False	True		True	False
+CLU	4	2	2	0	0	1	False	False	True		True	False
+CNN3	4	3	1	0	0	1	False	False	True		True	False
+COL11A1	4	4	0	1	0	0	False	True	False		True	False
+COL14A1	4	3	1	1	0	1	False	False	True		True	False
+COL18A1	4	4	0	1	0	0	False	True	False		True	False
+COL1A1	4	4	0	3	0	0	True	True	False		True	True
+COL1A2	4	4	0	3	0	0	True	True	False		True	True
+COL2A1	3	1	2	0	0	0	False	False	True	GSE94019	False	False
+COL3A1	3	3	0	3	0	0	True	True	False	GSE160306/GSE160310	False	False
+COL4A1	4	3	1	3	0	1	False	False	True		True	False
+COL4A2	4	3	1	3	0	1	False	False	True		True	False
+COL5A1	4	4	0	3	0	0	True	True	False		True	True
+COL5A2	4	4	0	2	0	0	True	True	False		True	True
+COL6A1	4	3	1	1	0	1	False	False	True		True	False
+COL6A2	4	4	0	3	0	0	True	True	False		True	True
+COL6A3	4	4	0	3	0	0	True	True	False		True	True
+COL8A1	4	3	1	1	0	1	False	False	True		True	False
+COL9A1	3	1	2	0	0	1	False	False	True	GSE94019	False	False
+COL9A2	4	1	3	0	0	3	False	False	True		True	False
+COTL1	4	4	0	2	0	0	True	True	False		True	True
+CPE	4	0	4	0	0	2	False	False	False		True	False
+CREG1	4	4	0	0	0	0	False	True	False		True	False
+CRIP2	4	3	1	1	0	1	False	False	True		True	False
+CRYAB	4	2	2	0	0	2	False	False	True		True	False
+CSF1R	4	3	1	1	0	1	False	False	True		True	False
+CSF2RA	3	3	0	0	0	0	False	True	False	GSE102485	False	False
+CST3	4	3	1	1	0	0	False	False	True		True	False
+CSTA	3	3	0	0	0	0	False	True	False	GSE160306/GSE160310	False	False
+CTHRC1	4	4	0	2	0	0	True	True	False		True	True
+CTSB	4	4	0	1	0	0	False	True	False		True	False
+CTSD	4	3	1	0	0	0	False	False	True		True	False
+CTSL	4	2	2	2	0	2	False	False	True		True	False
+CTSS	4	3	1	2	0	1	False	False	True		True	False
+CXCL8	4	4	0	1	0	0	False	True	False		True	False
+CYBB	3	3	0	1	0	0	False	True	False	GSE102485	False	False
+CYGB	4	2	2	1	0	2	False	False	True		True	False
+CYTOR	1	1	0	0	0	0	False	False	False	GSE102485;GSE94019;GSE60436	False	False
+DAB2	4	4	0	2	0	0	True	True	False		True	True
+DCBLD2	4	4	0	1	0	0	False	True	False		True	False
+DCN	4	3	1	1	0	1	False	False	True		True	False
+DKK3	4	3	1	0	0	1	False	False	True		True	False
+DLC1	4	3	1	2	0	1	False	False	True		True	False
+DMTN	4	0	4	0	0	3	False	False	False		True	False
+DOCK4	4	3	1	1	0	1	False	False	True		True	False
+DOCK9	4	1	3	0	0	2	False	False	True		True	False
+DPYSL3	4	3	1	0	0	1	False	False	True		True	False
+DSTN	4	3	1	0	0	1	False	False	True		True	False
+DUSP1	4	3	1	0	0	0	False	False	True		True	False
+EBF1	4	2	2	1	0	2	False	False	True		True	False
+EBF2	4	2	2	2	0	2	False	False	True		True	False
+ECSCR	3	2	1	2	0	1	False	False	True	GSE160306/GSE160310	False	False
+EDIL3	4	3	1	1	0	1	False	False	True		True	False
+EDNRA	4	3	1	2	0	1	False	False	True		True	False
+EEF1A1	4	4	0	0	0	0	False	True	False		True	False
+EFEMP1	4	3	1	1	0	1	False	False	True		True	False
+EGFL7	4	2	2	1	0	2	False	False	True		True	False
+ELL2	4	3	1	2	0	1	False	False	True		True	False
+ENO1	4	3	1	0	0	1	False	False	True		True	False
+ENPEP	3	3	0	2	0	0	True	True	False	GSE160306/GSE160310	False	False
+EPS8	4	4	0	1	0	0	False	True	False		True	False
+ERG	4	2	2	1	0	2	False	False	True		True	False
+ESAM	4	3	1	1	0	1	False	False	True		True	False
+F13A1	4	2	2	1	0	2	False	False	True		True	False
+F13B	2	2	0	0	0	0	False	True	False	GSE160306/GSE160310;GSE94019	False	False
+FAM13C	4	0	4	0	0	3	False	False	False		True	False
+FAM49A	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+FBXO7	4	3	1	0	0	0	False	False	True		True	False
+FCER1G	4	4	0	2	0	0	True	True	False		True	True
+FCGR1A	4	2	2	2	0	2	False	False	True		True	False
+FCGR2A	4	4	0	1	0	0	False	True	False		True	False
+FCGR2B	4	4	0	1	0	0	False	True	False		True	False
+FCGR3A	4	4	0	1	0	0	False	True	False		True	False
+FCGRT	4	3	1	1	0	1	False	False	True		True	False
+FCN1	3	1	2	0	0	1	False	False	True	GSE160306/GSE160310	False	False
+FGA	3	2	1	0	0	1	False	False	True	GSE160306/GSE160310	False	False
+FGB	3	2	1	0	0	1	False	False	True	GSE160306/GSE160310	False	False
+FGF23	2	2	0	0	0	0	False	True	False	GSE94019;GSE160306/GSE160310	False	False
+FGG	2	1	1	0	0	1	False	False	True	GSE94019;GSE160306/GSE160310	False	False
+FGL2	4	4	0	2	0	0	True	True	False		True	True
+FHL1	4	3	1	0	0	1	False	False	True		True	False
+FKBP1A	3	3	0	1	0	0	False	True	False	GSE102485	False	False
+FKBP5	4	3	1	0	0	0	False	False	True		True	False
+FKBP8	4	3	1	0	0	1	False	False	True		True	False
+FLT1	4	3	1	1	0	1	False	False	True		True	False
+FN1	4	4	0	3	0	0	True	True	False		True	True
+FOLR2	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+FOS	4	2	2	0	0	2	False	False	True		True	False
+FRMD4A	4	3	1	1	0	1	False	False	True		True	False
+FRZB	4	3	1	0	0	1	False	False	True		True	False
+FTH1	4	2	2	0	0	1	False	False	True		True	False
+FTL	4	4	0	1	0	0	False	True	False		True	False
+FYN	4	3	1	0	0	1	False	False	True		True	False
+GAB2	4	2	2	1	0	2	False	False	True		True	False
+GAPDH	4	4	0	0	0	0	False	True	False		True	False
+GLRX5	4	2	2	0	0	1	False	False	True		True	False
+GLUL	4	2	2	0	0	1	False	False	True		True	False
+GNG11	4	3	1	1	0	0	False	False	True		True	False
+GPNMB	4	3	1	2	0	0	False	False	True		True	False
+GPR183	4	4	0	2	0	0	True	True	False		True	True
+GPR34	4	3	1	2	0	1	False	False	True		True	False
+GPX1	4	4	0	1	0	0	False	True	False		True	False
+GPX3	4	2	2	0	0	2	False	False	True		True	False
+GRB10	4	2	2	0	0	2	False	False	True		True	False
+GRN	4	4	0	2	0	0	True	True	False		True	True
+GUCY1A1	1	0	1	0	0	1	False	False	False	GSE102485;GSE94019;GSE60436	False	False
+GUCY1B1	1	0	1	0	0	1	False	False	False	GSE94019;GSE102485;GSE60436	False	False
+GYPC	4	3	1	1	0	1	False	False	True		True	False
+GZMA	2	2	0	2	0	0	True	True	False	GSE160306/GSE160310;GSE94019	False	False
+HAMP	4	3	1	1	0	1	False	False	True		True	False
+HERPUD1	3	2	1	1	0	1	False	False	True	GSE60436	False	False
+HIF1A	4	3	1	1	0	1	False	False	True		True	False
+HIGD1B	3	2	1	1	0	1	False	False	True	GSE160306/GSE160310	False	False
+HIP1	4	4	0	1	0	0	False	True	False		True	False
+HLA-DMA	3	3	0	1	0	0	False	True	False	GSE102485	False	False
+HLA-DMB	4	4	0	2	0	0	True	True	False		True	True
+HLA-DPA1	4	4	0	2	0	0	True	True	False		True	True
+HLA-DPB1	4	3	1	2	0	1	False	False	True		True	False
+HLA-DQA1	3	3	0	1	0	0	False	True	False	GSE60436	False	False
+HLA-DQA2	3	2	1	0	0	1	False	False	True	GSE160306/GSE160310	False	False
+HLA-DQB1	4	4	0	0	0	0	False	True	False		True	False
+HLA-DRA	4	4	0	2	0	0	True	True	False		True	True
+HLA-DRB1	4	3	1	1	0	1	False	False	True		True	False
+HLA-DRB5	4	4	0	0	0	0	False	True	False		True	False
+HLA-DRB6	3	2	1	0	0	1	False	False	True	GSE160306/GSE160310	False	False
+HMBS	3	0	3	0	0	3	False	False	False	GSE94019	False	False
+HMOX1	4	4	0	1	0	0	False	True	False		True	False
+HSPG2	4	4	0	2	0	0	True	True	False		True	True
+ID3	4	4	0	1	0	0	False	True	False		True	False
+IER3	3	2	1	2	0	1	False	False	True	GSE60436	False	False
+IFI27	4	4	0	2	0	0	True	True	False		True	True
+IFI6	4	3	1	1	0	1	False	False	True		True	False
+IFITM3	4	4	0	0	0	0	False	True	False		True	False
+IGFBP6	4	3	1	1	0	0	False	False	True		True	False
+IGFBP7	4	3	1	2	0	1	False	False	True		True	False
+IGKC	1	1	0	0	0	0	False	False	False	GSE94019;GSE160306/GSE160310;GSE60436	False	False
+IGSF6	4	4	0	2	0	0	True	True	False		True	True
+IL2RG	3	3	0	1	0	0	False	True	False	GSE160306/GSE160310	False	False
+IL32	3	3	0	2	0	0	True	True	False	GSE160306/GSE160310	False	False
+IL33	4	2	2	0	0	1	False	False	True		True	False
+INSR	4	4	0	0	0	0	False	True	False		True	False
+ISLR	4	3	1	1	0	1	False	False	True		True	False
+ITGA2	4	4	0	2	0	0	True	True	False		True	True
+ITGB2	4	4	0	1	0	0	False	True	False		True	False
+ITGBL1	4	4	0	2	0	0	True	True	False		True	True
+ITM2A	4	3	1	0	0	1	False	False	True		True	False
+ITM2B	4	2	2	0	0	2	False	False	True		True	False
+JAML	2	2	0	0	0	0	False	True	False	GSE102485;GSE94019	False	False
+JCHAIN	2	1	1	1	0	0	False	False	True	GSE94019;GSE160306/GSE160310	False	False
+KCTD12	4	3	1	1	0	1	False	False	True		True	False
+KLF1	2	1	1	0	0	1	False	False	True	GSE160306/GSE160310;GSE94019	False	False
+KLKB1	3	1	2	0	0	1	False	False	True	GSE94019	False	False
+KNG1	2	1	1	0	0	1	False	False	True	GSE94019;GSE160306/GSE160310	False	False
+LAPTM5	4	4	0	2	0	0	True	True	False		True	True
+LCK	2	2	0	1	0	0	False	True	False	GSE160306/GSE160310;GSE94019	False	False
+LCP1	4	3	1	2	0	1	False	False	True		True	False
+LDB2	4	2	2	1	0	2	False	False	True		True	False
+LDLR	4	1	3	0	0	3	False	False	True		True	False
+LDLRAD4	3	3	0	0	0	0	False	True	False	GSE60436	False	False
+LGALS3	4	3	1	0	0	0	False	False	True		True	False
+LGMN	4	4	0	0	0	0	False	True	False		True	False
+LHFPL6	1	1	0	0	0	0	False	False	False	GSE60436;GSE102485;GSE94019	False	False
+LILRB2	4	4	0	1	0	0	False	True	False		True	False
+LIPA	4	4	0	2	0	0	True	True	False		True	True
+LPA	3	3	0	0	0	0	False	True	False	GSE94019	False	False
+LPAR6	4	3	1	2	0	1	False	False	True		True	False
+LRP2	4	1	3	0	0	0	False	False	True		True	False
+LSP1	4	3	1	1	0	0	False	False	True		True	False
+LST1	4	4	0	2	0	0	True	True	False		True	True
+LTBP1	4	3	1	2	0	1	False	False	True		True	False
+LUM	4	3	1	2	0	1	False	False	True		True	False
+LUZP2	4	2	2	0	0	2	False	False	True		True	False
+LYZ	4	4	0	1	0	0	False	True	False		True	False
+MAF	4	4	0	1	0	0	False	True	False		True	False
+MAGI1	4	2	2	0	0	2	False	False	True		True	False
+MAML2	4	4	0	2	0	0	True	True	False		True	True
+MANBA	4	2	2	0	0	2	False	False	True		True	False
+MAP1B	4	1	3	0	0	1	False	False	True		True	False
+MAP3K8	4	3	1	1	0	1	False	False	True		True	False
+MCAM	4	3	1	2	0	1	False	False	True		True	False
+MECOM	4	2	2	2	0	2	False	False	True		True	False
+MEP1A	2	1	1	0	0	1	False	False	True	GSE160306/GSE160310;GSE94019	False	False
+MFNG	4	3	1	2	0	1	False	False	True		True	False
+MGP	4	3	1	1	0	1	False	False	True		True	False
+MIR100HG	3	1	2	1	0	2	False	False	True	GSE60436	False	False
+MIR4435-2HG	2	2	0	1	0	0	False	True	False	GSE60436;GSE94019	False	False
+MKRN1	4	2	2	0	0	2	False	False	True		True	False
+MMP9	4	4	0	1	0	0	False	True	False		True	False
+MNDA	4	3	1	1	0	1	False	False	True		True	False
+MPEG1	4	4	0	1	0	0	False	True	False		True	False
+MRC1	4	4	0	1	0	0	False	True	False		True	False
+MS4A4A	4	4	0	1	0	0	False	True	False		True	False
+MS4A6A	4	4	0	2	0	0	True	True	False		True	True
+MS4A7	4	4	0	2	0	0	True	True	False		True	True
+MSR1	4	4	0	2	0	0	True	True	False		True	True
+MT2A	4	3	1	0	0	1	False	False	True		True	False
+MTATP6P1	2	1	1	0	0	1	False	False	True	GSE94019;GSE60436	False	False
+MYL6	4	3	1	0	0	1	False	False	True		True	False
+MYL9	4	3	1	1	0	1	False	False	True		True	False
+NAMPT	4	3	1	2	0	1	False	False	True		True	False
+NCF2	4	4	0	1	0	0	False	True	False		True	False
+NDUFA4L2	4	4	0	1	0	0	False	True	False		True	False
+NFIB	4	4	0	0	0	0	False	True	False		True	False
+NGF	2	2	0	2	0	0	True	True	False	GSE160306/GSE160310;GSE94019	False	False
+NNMT	4	4	0	2	0	0	True	True	False		True	True
+NOTCH3	4	3	1	2	0	1	False	False	True		True	False
+NPC2	4	3	1	1	0	0	False	False	True		True	False
+NPL	4	3	1	2	0	1	False	False	True		True	False
+NR2F2	4	4	0	1	0	0	False	True	False		True	False
+NR2F2-AS1	2	1	1	1	0	1	False	False	True	GSE94019;GSE60436	False	False
+NRCAM	4	2	2	0	0	2	False	False	True		True	False
+NRG3	4	0	4	0	0	3	False	False	False		True	False
+NTM	4	0	4	0	0	3	False	False	False		True	False
+OLR1	4	4	0	0	0	0	False	True	False		True	False
+PABPC1	4	4	0	1	0	0	False	True	False		True	False
+PALLD	4	4	0	2	0	0	True	True	False		True	True
+PARD3	4	2	2	0	0	2	False	False	True		True	False
+PCDH17	3	3	0	1	0	0	False	True	False	GSE60436	False	False
+PCOLCE	4	3	1	0	0	1	False	False	True		True	False
+PDE3A	4	3	1	0	0	1	False	False	True		True	False
+PDE4D	4	1	3	0	0	2	False	False	True		True	False
+PDGFRB	4	4	0	2	0	0	True	True	False		True	True
+PDLIM3	4	4	0	1	0	0	False	True	False		True	False
+PEAK1	3	3	0	0	0	0	False	True	False	GSE60436	False	False
+PECAM1	4	3	1	2	0	1	False	False	True		True	False
+PFKFB3	4	3	1	0	0	0	False	False	True		True	False
+PHLDA1	4	2	2	1	0	2	False	False	True		True	False
+PIEZO2	4	4	0	2	0	0	True	True	False		True	True
+PIM1	4	2	2	1	0	1	False	False	True		True	False
+PITPNC1	4	1	3	0	0	2	False	False	True		True	False
+PLCB1	4	2	2	1	0	2	False	False	True		True	False
+PLEKHG1	4	4	0	1	0	0	False	True	False		True	False
+PLOD2	4	3	1	1	0	1	False	False	True		True	False
+PLXDC1	4	1	3	1	0	3	False	False	True		True	False
+PLXDC2	4	3	1	1	0	1	False	False	True		True	False
+PMEPA1	4	4	0	2	0	0	True	True	False		True	True
+PODXL	4	1	3	1	0	2	False	False	True		True	False
+POSTN	3	3	0	3	0	0	True	True	False	GSE160306/GSE160310	False	False
+PPARD	4	3	1	0	0	1	False	False	True		True	False
+PRDX1	4	3	1	0	0	1	False	False	True		True	False
+PRDX4	4	4	0	2	0	0	True	True	False		True	True
+PRELP	4	3	1	0	0	0	False	False	True		True	False
+PREX2	4	4	0	0	0	0	False	True	False		True	False
+PRKG1	4	2	2	1	0	2	False	False	True		True	False
+PSAP	4	3	1	2	0	1	False	False	True		True	False
+PTMA	4	3	1	0	0	1	False	False	True		True	False
+PTPRB	4	2	2	1	0	2	False	False	True		True	False
+PTPRC	4	4	0	1	0	0	False	True	False		True	False
+PTPRG	4	3	1	0	0	1	False	False	True		True	False
+PTPRK	4	3	1	1	0	1	False	False	True		True	False
+PTPRM	4	3	1	0	0	1	False	False	True		True	False
+RAMP2	4	3	1	0	0	1	False	False	True		True	False
+RAPGEF1	4	2	2	0	0	2	False	False	True		True	False
+RAPGEF5	3	2	1	0	0	1	False	False	True	GSE60436	False	False
+RBM38	4	2	2	0	0	1	False	False	True		True	False
+RBM47	4	3	1	1	0	0	False	False	True		True	False
+RBMS3	4	2	2	1	0	2	False	False	True		True	False
+RGCC	4	3	1	1	0	1	False	False	True		True	False
+RGS1	4	4	0	1	0	0	False	True	False		True	False
+RGS2	4	2	2	0	0	2	False	False	True		True	False
+RGS5	4	3	1	1	0	0	False	False	True		True	False
+RIPOR2	1	0	1	0	0	1	False	False	False	GSE94019;GSE102485;GSE60436	False	False
+RNASE1	4	2	2	1	0	1	False	False	True		True	False
+RNASET2	4	4	0	1	0	0	False	True	False		True	False
+RNF144B	4	3	1	1	0	1	False	False	True		True	False
+RNF149	4	2	2	1	0	2	False	False	True		True	False
+RUNX3	4	4	0	1	0	0	False	True	False		True	False
+S100A1	4	2	2	0	0	2	False	False	True		True	False
+S100A13	4	3	1	0	0	1	False	False	True		True	False
+S100A4	4	3	1	2	0	1	False	False	True		True	False
+S100A6	4	4	0	1	0	0	False	True	False		True	False
+S100A8	4	1	3	1	0	2	False	False	True		True	False
+S100A9	4	1	3	1	0	2	False	False	True		True	False
+SAMD3	3	2	1	1	0	1	False	False	True	GSE94019	False	False
+SAMHD1	4	2	2	1	0	2	False	False	True		True	False
+SAT1	4	3	1	1	0	1	False	False	True		True	False
+SDC4	4	2	2	0	0	1	False	False	True		True	False
+SDCBP	4	2	2	1	0	1	False	False	True		True	False
+SELENOP	1	1	0	0	0	0	False	False	False	GSE94019;GSE102485;GSE60436	False	False
+SELL	4	2	2	1	0	1	False	False	True		True	False
+SEMA5A	4	4	0	2	0	0	True	True	False		True	True
+SERF2	4	3	1	0	0	1	False	False	True		True	False
+SERPINA1	4	2	2	1	0	2	False	False	True		True	False
+SERPIND1	3	1	2	0	0	2	False	False	True	GSE160306/GSE160310	False	False
+SERPINH1	4	3	1	2	0	1	False	False	True		True	False
+SGK1	4	3	1	1	0	0	False	False	True		True	False
+SH3BGRL3	4	3	1	1	0	1	False	False	True		True	False
+SIPA1L1	4	3	1	0	0	1	False	False	True		True	False
+SKAP1	2	2	0	1	0	0	False	True	False	GSE160306/GSE160310;GSE94019	False	False
+SLC16A10	4	2	2	1	0	1	False	False	True		True	False
+SLC1A3	4	2	2	0	0	2	False	False	True		True	False
+SLC25A37	4	3	1	0	0	1	False	False	True		True	False
+SLC25A39	4	3	1	0	0	1	False	False	True		True	False
+SLC40A1	4	3	1	1	0	1	False	False	True		True	False
+SLC4A1	4	2	2	0	0	2	False	False	True		True	False
+SLCO2B1	4	4	0	2	0	0	True	True	False		True	True
+SNCA	4	1	3	0	0	2	False	False	True		True	False
+SORT1	4	1	3	0	0	3	False	False	True		True	False
+SOX5	4	2	2	0	0	2	False	False	True		True	False
+SPARC	4	3	1	3	0	1	False	False	True		True	False
+SPOCK1	4	4	0	1	0	0	False	True	False		True	False
+SPP1	4	4	0	1	0	0	False	True	False		True	False
+SRGN	4	3	1	2	0	1	False	False	True		True	False
+ST6GALNAC3	4	3	1	1	0	1	False	False	True		True	False
+STAB1	4	4	0	2	0	0	True	True	False		True	True
+STAT4	4	3	1	2	0	1	False	False	True		True	False
+STK17B	4	3	1	2	0	1	False	False	True		True	False
+STRADB	4	2	2	0	0	1	False	False	True		True	False
+SULF1	4	4	0	2	0	0	True	True	False		True	True
+SYNE2	4	0	4	0	0	3	False	False	False		True	False
+SYTL3	4	3	1	1	0	0	False	False	True		True	False
+TAGLN	4	4	0	2	0	0	True	True	False		True	True
+TBX2	4	3	1	0	0	1	False	False	True		True	False
+TCF4	4	4	0	1	0	0	False	True	False		True	False
+TCIM	1	0	1	0	0	1	False	False	False	GSE102485;GSE94019;GSE60436	False	False
+THBS2	4	3	1	2	0	1	False	False	True		True	False
+THY1	4	3	1	2	0	1	False	False	True		True	False
+TIMP1	4	4	0	2	0	0	True	True	False		True	True
+TINAGL1	4	3	1	2	0	1	False	False	True		True	False
+TM4SF1	4	2	2	2	0	2	False	False	True		True	False
+TM4SF18	4	4	0	2	0	0	True	True	False		True	True
+TMSB10	4	3	1	2	0	1	False	False	True		True	False
+TNR	3	0	3	0	0	3	False	False	False	GSE94019	False	False
+TPI1	4	3	1	0	0	1	False	False	True		True	False
+TPM1	4	3	1	0	0	1	False	False	True		True	False
+TPM2	4	4	0	1	0	0	False	True	False		True	False
+TPT1	4	4	0	1	0	0	False	True	False		True	False
+TRAC	2	1	1	0	0	1	False	False	True	GSE60436;GSE94019	False	False
+TRBC2	2	2	0	1	0	0	False	True	False	GSE94019;GSE60436	False	False
+TREM2	4	4	0	2	0	0	True	True	False		True	True
+TRIM58	4	1	3	0	0	3	False	False	True		True	False
+TSC22D1	4	2	2	0	0	1	False	False	True		True	False
+TYROBP	4	4	0	2	0	0	True	True	False		True	True
+UACA	4	4	0	2	0	0	True	True	False		True	True
+UBASH3B	4	2	2	2	0	2	False	False	True		True	False
+UBB	4	3	1	0	0	1	False	False	True		True	False
+UCHL1	4	1	3	0	0	2	False	False	True		True	False
+VAMP8	4	4	0	1	0	0	False	True	False		True	False
+VCAN	4	4	0	2	0	0	True	True	False		True	True
+VIM	4	4	0	1	0	0	False	True	False		True	False
+VSIG4	4	4	0	1	0	0	False	True	False		True	False
+VTN	3	1	2	0	0	0	False	False	True	GSE94019	False	False
+VWF	4	4	0	2	0	0	True	True	False		True	True
+WWTR1	4	4	0	1	0	0	False	True	False		True	False
+YBX3	4	1	3	0	0	1	False	False	True		True	False
+ZBTB20	4	2	2	0	0	1	False	False	True		True	False
+ZNF331	4	1	3	0	0	3	False	False	True		True	False

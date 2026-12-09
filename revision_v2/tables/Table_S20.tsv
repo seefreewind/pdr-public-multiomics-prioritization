@@ -1,0 +1,11 @@
+Table S20. Lead FinnGen variants endpoints and MHC flags for Table 3
+Post hoc sensitivity analysis / technical verification; full precision preserved. Missing numeric values are blank (not zero); Inf is textual positive infinity. See File_information for units and numerical-zero interpretation.
+gene	primary_genomic_rank	retina_twas_best_p	retina_twas_best_fdr_within_endpoint	endpoint	chrom	pos	ref	alt	rsids	pval	finngen_mhc_locus_flag	lead_variant
+COL5A1	1	0.0329	0.45402	DM_RETINOPATHY	9	134809592	C	A	rs547098960	0.000191069	False	9:134809592:C:A
+CTSB	3	0.0207	0.3360705882352941	DM_RETINOPATHY	8	11853465	G	A	rs1137063	0.000200919	False	8:11853465:G:A
+CFH	7	0.013	0.2391999999999999	DM_RETINOPATHY	1	196699230	GT	G		8.89611e-19	False	1:196699230:GT:G
+CDH6	25	0.00198	0.042036923076923	DM_RETINOPATHY	5	31210243	G	A	rs116013291	1.39791e-05	False	5:31210243:G:A
+CDH2	34.5	0.0225	0.2832	DM_RETINOPATHY_EXMORE	18	28148255	A	G	rs12458418	2.36854e-08	False	18:28148255:A:G
+FRMD4A	34.5	4.97e-05	0.0011431	DM_RETINOPATHY	10	13968122	G	A	rs2447014	1.58318e-05	False	10:13968122:G:A
+CTSD	69	0.0459	0.5413846153846154	DM_RETINOPATHY_STRICT	11	1753149	G	A	rs556470768	0.000647769	False	11:1753149:G:A
+LSP1	212	0.00325	0.0640714285714285	DM_RETINOPATHY_EXMORE	11	1868229	G	A	rs76719806	0.0021727	False	11:1868229:G:A

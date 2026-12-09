@@ -1,0 +1,12 @@
+Article title	Integrating cell-type-resolved transcriptomics with human genetic evidence prioritizes candidate genes in proliferative diabetic retinopathy
+Journal	Journal of Applied Genetics
+Authors	Yi Zha; Da Lin; Ying Chen; Yue Liu; Yu Zhang
+Affiliations	1 The Second Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China. 2 Wenzhou Medical University, Wenzhou, Zhejiang, China.
+Corresponding author	Yu Zhang; zhangyu1@wzhealth.com; ORCID 0000-0001-8579-3692
+Online Resource	1: Supplementary Tables S1-S22; supplementary text/figures are Online Resource 3; code/data are Online Resource 2
+Missing values	Blank = unavailable; zero is a recorded numeric value; Inf = positive infinity from df_prior, stored as text because XLSX has no native infinity
+Numerical zero P values	min_scrna_padj zeros are preserved historical source exports, compatible with numerical underflow and not exact P=0. No original log P values were recovered. Status flags are added; primary ranks are unchanged.
+Units	P/FDR and fractions: unitless; log2FC: log2 disease/reference; counts: cells, samples or genes as specified; ranks/scores: ordinal; percent columns: percentage points unless a fraction is explicit
+Cluster sensitivity	Dataset/sample compositions, all six partition metrics and per-cluster maximum Jaccard are in Online Resource 2 analysis/cluster_V2 and Online Resource 3; no new candidate filtering or ranks
+Historical score	historical_annotation_weighted_score is a historical source field, not the current primary_genomic_score
+Provenance paths	Computer-specific absolute parents were removed; relative source paths, resource/model names and original scientific identifiers are retained. Full redaction map is an author-side audit.

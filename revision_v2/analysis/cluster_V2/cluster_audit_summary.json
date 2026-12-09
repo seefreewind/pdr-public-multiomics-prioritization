@@ -1,0 +1,123 @@
+{
+  "cells": 16466,
+  "samples": 9,
+  "concentrated_clusters": [
+    0,
+    4,
+    5,
+    7,
+    9,
+    15,
+    16,
+    17
+  ],
+  "dataset_majority_counts": {
+    "GSE245561": 12,
+    "GSE165784": 9
+  },
+  "dataset_gt90_counts": {
+    "GSE245561": 3,
+    "GSE165784": 2
+  },
+  "dataset_exclusive_clusters": [],
+  "dataset_fraction_range": [
+    0.003278688524590164,
+    0.9888535031847133
+  ],
+  "partition_metrics": [
+    {
+      "qc": 30,
+      "representation": "uncorrected",
+      "cells": 16466,
+      "new_clusters": 27,
+      "ARI_original21": 0.6257317623032138,
+      "NMI_original21": 0.770133480730464,
+      "mean_maximum_jaccard": 0.6102363136351274,
+      "median_maximum_jaccard": 0.5710659898477157,
+      "min_maximum_jaccard": 0.2576419213973799,
+      "max_maximum_jaccard": 0.9727272727272728
+    },
+    {
+      "qc": 30,
+      "representation": "dataset",
+      "cells": 16466,
+      "new_clusters": 21,
+      "ARI_original21": 0.7348570142593558,
+      "NMI_original21": 0.8323012780889643,
+      "mean_maximum_jaccard": 0.690080824432801,
+      "median_maximum_jaccard": 0.7932773109243697,
+      "min_maximum_jaccard": 0.2580152671755725,
+      "max_maximum_jaccard": 0.9956803455723542
+    },
+    {
+      "qc": 30,
+      "representation": "sample_id",
+      "cells": 16466,
+      "new_clusters": 17,
+      "ARI_original21": 0.6022117119723971,
+      "NMI_original21": 0.7356412415313802,
+      "mean_maximum_jaccard": 0.5432143939240728,
+      "median_maximum_jaccard": 0.48291571753986334,
+      "min_maximum_jaccard": 0.17402597402597403,
+      "max_maximum_jaccard": 0.990667623833453
+    },
+    {
+      "qc": 20,
+      "representation": "uncorrected",
+      "cells": 15429,
+      "new_clusters": 25,
+      "ARI_original21": 0.5853800325646706,
+      "NMI_original21": 0.763186284614024,
+      "mean_maximum_jaccard": 0.5609483455296493,
+      "median_maximum_jaccard": 0.5345794392523364,
+      "min_maximum_jaccard": 0.1835985312117503,
+      "max_maximum_jaccard": 0.9814814814814815
+    },
+    {
+      "qc": 20,
+      "representation": "dataset",
+      "cells": 15429,
+      "new_clusters": 20,
+      "ARI_original21": 0.7390479154210712,
+      "NMI_original21": 0.8350581171029132,
+      "mean_maximum_jaccard": 0.7245433729354913,
+      "median_maximum_jaccard": 0.8070333633904418,
+      "min_maximum_jaccard": 0.20663995420721237,
+      "max_maximum_jaccard": 0.9955257270693513
+    },
+    {
+      "qc": 20,
+      "representation": "sample_id",
+      "cells": 15429,
+      "new_clusters": 18,
+      "ARI_original21": 0.5468511300381563,
+      "NMI_original21": 0.715096706588673,
+      "mean_maximum_jaccard": 0.45298579332721023,
+      "median_maximum_jaccard": 0.4503092783505155,
+      "min_maximum_jaccard": 0.1224051539012169,
+      "max_maximum_jaccard": 0.9907407407407407
+    }
+  ],
+  "retention": [
+    {
+      "threshold": 10,
+      "retained_cells": 10713,
+      "percentage": 65.06133851572937
+    },
+    {
+      "threshold": 15,
+      "retained_cells": 13820,
+      "percentage": 83.93052350297583
+    },
+    {
+      "threshold": 20,
+      "retained_cells": 15429,
+      "percentage": 93.70217417709219
+    },
+    {
+      "threshold": 30,
+      "retained_cells": 16466,
+      "percentage": 100.0
+    }
+  ]
+}

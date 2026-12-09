@@ -1,0 +1,21 @@
+Table S9. Evidence-layer correlations with explicit evaluability scopes
+Post hoc sensitivity analysis / technical verification; full precision preserved. Missing numeric values are blank (not zero); Inf is textual positive infinity. See File_information for units and numerical-zero interpretation.
+layer_a	layer_b	scope	n	rho	rank_basis	interpretation
+scrna	bulk	all_candidates_midpoint	430	0.2871291860026229	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+scrna	bulk	jointly_evaluable	430	0.2871291860026229	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+scrna	bulk	jointly_evaluable_nonMHC	416	0.2818424830293378	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+scrna	finngen	all_candidates_midpoint	430	0.0675486558652177	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+scrna	finngen	jointly_evaluable	430	0.1120206763190208	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+scrna	finngen	jointly_evaluable_nonMHC	416	0.0710323139419429	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+scrna	twas	all_candidates_midpoint	430	0.0341740714755974	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+scrna	twas	jointly_evaluable	276	0.0837614437171923	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+scrna	twas	jointly_evaluable_nonMHC	264	0.0414408113177104	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+bulk	finngen	all_candidates_midpoint	430	-0.0147282916418053	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+bulk	finngen	jointly_evaluable	430	0.0084895911633409	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+bulk	finngen	jointly_evaluable_nonMHC	416	-0.0132734349031443	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+bulk	twas	all_candidates_midpoint	430	0.0507068801416653	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+bulk	twas	jointly_evaluable	276	0.0255238457529171	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+bulk	twas	jointly_evaluable_nonMHC	264	0.0092405335951931	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+finngen	twas	all_candidates_midpoint	430	0.0426953406157425	primary masked midpoint ranks	descriptive dependence; low correlation does not establish independence
+finngen	twas	jointly_evaluable	276	0.0860110566360444	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence
+finngen	twas	jointly_evaluable_nonMHC	264	-0.0423863134805413	observed unmasked source-vector ranks; complete pairs	descriptive dependence; low correlation does not establish independence

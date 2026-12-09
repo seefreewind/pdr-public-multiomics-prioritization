@@ -1,0 +1,11 @@
+dataset,sample_id,sample_title,input_format,h5ad_path,n_cells,n_genes,median_counts,median_genes,median_pct_mt,p95_pct_mt,disease_state
+GSE165784,GSM5049904,RRD-ERM1,wide_gene_by_cell_tsv,data/processed/scrna_h5ad/GSE165784/GSM5049904.raw.h5ad,3481,23441,4122.0,1331.0,15.194123819517314,26.264880952380953,Proliferative vitreoretinopathy
+GSE165784,GSM5049905,PDR-ERM-51,wide_gene_by_cell_tsv,data/processed/scrna_h5ad/GSE165784/GSM5049905.raw.h5ad,1765,23091,4357.0,1559.0,16.3265306122449,36.64912709592049,Proliferative diabetic retinopathy
+GSE165784,GSM5049906,PDR-ERM-59,wide_gene_by_cell_tsv,data/processed/scrna_h5ad/GSE165784/GSM5049906.raw.h5ad,1413,21494,5062.0,1637.0,11.483253588516746,20.799505730321172,Proliferative diabetic retinopathy
+GSE165784,GSM5277737,F47-PDR-ERM,wide_gene_by_cell_tsv,data/processed/scrna_h5ad/GSE165784/GSM5277737.raw.h5ad,1058,19357,2922.5,1227.0,13.034770664278046,21.563909084812785,Proliferative diabetic retinopathy
+GSE165784,GSM5690478,PDR-FM-0609_matrix_10X.tar.gz,10x_mtx,data/processed/scrna_h5ad/GSE165784/GSM5690478.raw.h5ad,1255,22265,8266.0,2356.0,7.456416636705399,20.709788203239427,Proliferative diabetic retinopathy
+GSE165784,GSM5690479,PDR-ERM-210630_matrix_10X.tar.gz,10x_mtx,data/processed/scrna_h5ad/GSE165784/GSM5690479.raw.h5ad,2520,24304,6651.0,1997.0,7.02899843454361,15.517005696892724,Proliferative diabetic retinopathy
+GSE245561,GSM7845000,AF-TD-FAW-1,10x_mtx,data/processed/scrna_h5ad/GSE245561/GSM7845000.raw.h5ad,1130,36601,1408.0,798.5,5.403474345803261,15.231929868459702,Proliferative diabetic retinopathy
+GSE245561,GSM7845001,AF-TD-FAW-2,10x_mtx,data/processed/scrna_h5ad/GSE245561/GSM7845001.raw.h5ad,1592,36601,7988.0,2807.0,5.258661694824696,18.97835627198216,Proliferative diabetic retinopathy
+GSE245561,GSM7845002,AF-TD-TED-2,10x_mtx,data/processed/scrna_h5ad/GSE245561/GSM7845002.raw.h5ad,5371,36601,7652.0,3067.0,5.777433142066002,27.753645181655884,Proliferative diabetic retinopathy
+GSE245561,GSM7845003,AF-TTF-1,10x_mtx,data/processed/scrna_h5ad/GSE245561/GSM7845003.raw.h5ad,1835,36601,2987.0,1495.0,4.390644282102585,29.660955071449273,Proliferative diabetic retinopathy

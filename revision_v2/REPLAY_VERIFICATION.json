@@ -1,0 +1,38 @@
+{
+  "scope": "Four bounded downstream commands; no upstream raw-data rerun claimed",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "scripts/replay_downstream.py",
+        "--inputs",
+        "replay_inputs",
+        "--output",
+        "replay_test"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "scripts/replay_clusters_V2.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "scripts/figure_parts_V2.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "scripts/figures.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_numeric_strings_preserved": true
+}
